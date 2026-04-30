@@ -1,0 +1,53 @@
+{
+  "comparator": null,
+  "cpu": "Apple M3",
+  "implementation": "fast",
+  "measurements": [
+    {
+      "iqr_s": 0.010278312023729086,
+      "median_s": 0.07448429195210338,
+      "n": 10,
+      "peak_mb": 6.260909080505371
+    },
+    {
+      "iqr_s": 0.011704625096172094,
+      "median_s": 0.368335000006482,
+      "n": 50,
+      "peak_mb": 6.265881538391113
+    },
+    {
+      "iqr_s": 0.028543416527099907,
+      "median_s": 1.466732667060569,
+      "n": 200,
+      "peak_mb": 6.284936904907227
+    },
+    {
+      "iqr_s": 0.18584083404857665,
+      "median_s": 7.451612874865532,
+      "n": 1000,
+      "peak_mb": 6.26981258392334
+    },
+    {
+      "iqr_s": 3.213409853982739,
+      "median_s": 17.445331000024453,
+      "n": 2070,
+      "peak_mb": 6.270427703857422
+    }
+  ],
+  "n_values": [
+    10,
+    50,
+    200,
+    1000,
+    2070
+  ],
+  "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+  "python_executable": "python",
+  "python_version": "3.13.5",
+  "repetitions": 5,
+  "seed": 42,
+  "tier": "report",
+  "tier_image_count": 2070,
+  "timestamp": "2026-04-29T16:52:12+00:00",
+  "warmup": 10
+}

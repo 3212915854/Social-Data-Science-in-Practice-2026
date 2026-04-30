@@ -1,0 +1,28 @@
+         148092902 function calls (148092551 primitive calls) in 35.351 seconds
+
+   Ordered by: cumulative time
+   List reduced from 403 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      200    0.000    0.000   35.351    0.177 harness.py:172(<lambda>)
+      200    0.001    0.000   35.350    0.177 baseline.py:233(hash_image)
+      200    0.107    0.001   35.348    0.177 baseline.py:97(from_file)
+      200    0.001    0.000   35.073    0.175 baseline.py:104(from_image)
+      200    0.002    0.000   21.665    0.108 baseline.py:136(find_hash_256_from_float_luma)
+      200   19.160    0.096   21.179    0.106 baseline.py:207(box_filter)
+      200    1.886    0.009   13.310    0.067 baseline.py:124(fill_float_luma_from_buffer_image)
+ 12331247    3.560    0.000   11.419    0.000 Image.py:1680(getpixel)
+ 12332047    2.378    0.000    5.076    0.000 Image.py:882(load)
+ 24663694    2.229    0.000    3.382    0.000 Image.py:560(im)
+ 24666119    1.154    0.000    1.154    0.000 {built-in method builtins.isinstance}
+ 12331247    1.083    0.000    1.083    0.000 {method 'getpixel' of 'ImagingCore' objects}
+ 24662926    1.038    0.000    1.038    0.000 {built-in method builtins.max}
+ 12331847    1.017    0.000    1.017    0.000 {method 'pixel_access' of 'ImagingCore' objects}
+ 24662502    0.981    0.000    0.981    0.000 {built-in method builtins.min}
+      200    0.353    0.002    0.353    0.002 baseline.py:171(dct_64_to_16)
+      200    0.001    0.000    0.161    0.001 Image.py:3409(open)
+     7616    0.120    0.000    0.120    0.000 {method 'read' of '_io.BufferedReader' objects}
+      400    0.001    0.000    0.090    0.000 Image.py:1265(copy)
+      200    0.084    0.000    0.084    0.000 baseline.py:163(decimate_float)
+
+

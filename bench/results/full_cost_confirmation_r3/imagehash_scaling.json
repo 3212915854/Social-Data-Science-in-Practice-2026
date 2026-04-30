@@ -1,0 +1,62 @@
+{
+  "comparator": "pHash",
+  "cpu": "Apple M3",
+  "implementation": "imagehash",
+  "measurement_scope": "runtime only: file I/O, image decode, and hash computation; full-tier tracemalloc skipped after the standard scaling path exceeded 35 minutes without producing a FINd-fast artifact",
+  "measurements": [
+    {
+      "iqr_s": 0.0020052918698638678,
+      "median_s": 0.005655792076140642,
+      "n": 10,
+      "peak_mb": null
+    },
+    {
+      "iqr_s": 0.007471207994967699,
+      "median_s": 0.02616220898926258,
+      "n": 50,
+      "peak_mb": null
+    },
+    {
+      "iqr_s": 0.029344000155106187,
+      "median_s": 0.1194145418703556,
+      "n": 200,
+      "peak_mb": null
+    },
+    {
+      "iqr_s": 0.17702454118989408,
+      "median_s": 0.5499326670542359,
+      "n": 1000,
+      "peak_mb": null
+    },
+    {
+      "iqr_s": 0.2471587909385562,
+      "median_s": 1.0894899580162019,
+      "n": 2070,
+      "peak_mb": null
+    },
+    {
+      "iqr_s": 1.2471337921451777,
+      "median_s": 38.481312749907374,
+      "n": 55972,
+      "peak_mb": null
+    }
+  ],
+  "memory_scope": "not measured by this full-tier runtime confirmation",
+  "n_values": [
+    10,
+    50,
+    200,
+    1000,
+    2070,
+    55972
+  ],
+  "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+  "python_executable": "python",
+  "python_version": "3.13.5",
+  "repetitions": 3,
+  "seed": 42,
+  "tier": "full",
+  "tier_image_count": 55972,
+  "timestamp": "2026-04-29T21:28:21+00:00",
+  "warmup": 1
+}

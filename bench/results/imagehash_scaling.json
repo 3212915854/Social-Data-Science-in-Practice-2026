@@ -1,0 +1,53 @@
+{
+  "comparator": "pHash",
+  "cpu": "Apple M3",
+  "implementation": "imagehash",
+  "measurements": [
+    {
+      "iqr_s": 0.00011506211012601852,
+      "median_s": 0.005073084030300379,
+      "n": 10,
+      "peak_mb": 0.07189083099365234
+    },
+    {
+      "iqr_s": 0.004051604424603283,
+      "median_s": 0.02515291702002287,
+      "n": 50,
+      "peak_mb": 0.07191848754882812
+    },
+    {
+      "iqr_s": 0.012849729391746223,
+      "median_s": 0.09893520781770349,
+      "n": 200,
+      "peak_mb": 0.07082557678222656
+    },
+    {
+      "iqr_s": 0.07701818738132715,
+      "median_s": 0.5061786249279976,
+      "n": 1000,
+      "peak_mb": 0.0707235336303711
+    },
+    {
+      "iqr_s": 0.1597551868762821,
+      "median_s": 1.0503762909211218,
+      "n": 2070,
+      "peak_mb": 0.07079505920410156
+    }
+  ],
+  "n_values": [
+    10,
+    50,
+    200,
+    1000,
+    2070
+  ],
+  "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+  "python_executable": "python",
+  "python_version": "3.13.5",
+  "repetitions": 5,
+  "seed": 42,
+  "tier": "report",
+  "tier_image_count": 2070,
+  "timestamp": "2026-04-29T16:53:04+00:00",
+  "warmup": 10
+}

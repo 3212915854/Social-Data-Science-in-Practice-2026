@@ -1,0 +1,6562 @@
+{
+  "algorithms": [
+    "find_fast",
+    "imagehash_phash"
+  ],
+  "cpu": "Apple M3",
+  "method": {
+    "comparator": "imagehash.phash, the project comparator already chosen for accuracy and cost reporting",
+    "dataset_tier_strategy": "dev tier, deterministically sampled with seed 42 to bound cost while preserving reproducibility",
+    "metric_inventory": "raw Hamming distance, hash bit length, and normalized distance for each original-vs-perturbed comparison",
+    "perturbation_set": "JPEG compression, resizing, small rotation, and brightness gain cover compression, scale, geometry, and photometric changes"
+  },
+  "perturbations": [
+    "jpeg_q50",
+    "resize_80",
+    "rotate_5",
+    "brightness_120"
+  ],
+  "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+  "python_executable": "python",
+  "python_version": "3.13.5",
+  "records": [
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0066_10184581.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 60,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.234375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0187_10225478.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0101_10191756.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 92,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.359375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0193_10228601.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0111_10193920.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0121_10196082.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 98,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.3828125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0013_10178965.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0002_10178994.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0064_10184350.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 74,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.2890625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0044_10181523.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 74,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.2890625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0136_10202118.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0170_10214893.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 100,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.390625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0128_10198543.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 76,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.296875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0076_10186532.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 84,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.328125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0158_10211056.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 106,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.4140625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0167_10214171.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 60,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.234375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0045_10181615.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 62,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.2421875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.0703125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0130_10198959.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 88,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.34375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0030_10179686.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0003_16650056.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 76,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.296875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0159_10211221.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 86,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.3359375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0015_10178995.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 76,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.296875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0042_10181435.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 46,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.1796875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0126_10197357.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 78,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.3046875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0186_10225253.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 54,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.2109375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0162_10211529.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0047_10182002.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 96,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 20,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0110_10193857.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 58,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.2265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0005_10178750.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 80,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 22,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.0859375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0194_10229213.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 28,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.109375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0037_10180484.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 52,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0122_10196211.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 60,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.234375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0012_10178947.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0036_10180480.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 78,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.3046875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0153_10208860.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 84,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.328125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0069_10185310.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 66,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.2578125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0061_10183954.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 48,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0195_10229670.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 22,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.0859375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0032_10179959.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 94,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.3671875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0172_10216121.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0171_10215575.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0060_10183950.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0010_10178897.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 62,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.2421875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0144_10205090.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 76,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.296875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0160_10211346.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 88,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.34375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0052_10183062.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 78,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.3046875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 20,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0125_10196890.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 60,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.234375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0106_10192911.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 74,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.2890625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0073_10186012.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 86,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.3359375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0113_10193990.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 70,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.2734375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0105_10192612.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 78,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.3046875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0095_10190998.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 56,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.0703125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0103_10191848.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0145_10205339.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 80,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0043_10181451.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0000_12268686.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 80,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0161_10211442.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 62,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.2421875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0192_10228182.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 90,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.3515625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0016_10179030.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 84,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.328125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.0703125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0080_10187750.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0102_10191792.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 76,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.296875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0038_10180496.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 86,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.3359375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0156_10210182.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 84,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.328125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0176_10218648.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 58,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.2265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0135_10201984.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 80,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0078_10187244.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0115_10194451.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 62,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.2421875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0019_10179093.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0014_10178967.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 92,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.359375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0177_10219353.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 58,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.2265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0146_10206806.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.0703125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 70,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.2734375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0179_10221060.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0065_10184570.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 70,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.2734375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0084_10188089.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 80,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0165_10213184.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0046_10181681.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0104_10192172.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 58,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.2265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0079_10187436.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 78,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.3046875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0054_10183592.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 64,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0196_10230054.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 54,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.2109375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0085_10188545.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0118_10195478.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 48,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0109_10193634.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 64,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0133_10201020.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 62,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.2421875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0142_10203699.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 84,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.328125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0033_10180354.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 76,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.296875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0018_10179070.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 78,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.3046875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0140_10202659.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 60,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.234375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0123_10196584.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 62,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.2421875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0175_10218429.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 58,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.2265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0063_10184028.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 82,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.3203125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.25,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0083_10187905.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0148_10207014.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 68,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.0546875,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0100_10191705.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 66,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.2578125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0155_10209544.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.0703125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.0234375,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0072_10185738.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.015625,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 58,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.2265625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 6,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.09375,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 16,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0027_10179556.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 80,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.3125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.1875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 8,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0184_10224435.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 72,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.28125,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.15625,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 18,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.0703125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0112_10193966.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.0078125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 2,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.03125,
+      "perturbation": "jpeg_q50"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 12,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.046875,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 0,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.0,
+      "perturbation": "resize_80"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 94,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.3671875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 14,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.21875,
+      "perturbation": "rotate_5"
+    },
+    {
+      "algorithm": "find_fast",
+      "bit_length": 256,
+      "hamming_distance": 10,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.0390625,
+      "perturbation": "brightness_120"
+    },
+    {
+      "algorithm": "imagehash_phash",
+      "bit_length": 64,
+      "hamming_distance": 4,
+      "image_path": "data/meme_dev/0051_10183028.jpg",
+      "normalized_distance": 0.0625,
+      "perturbation": "brightness_120"
+    }
+  ],
+  "sample_paths": [
+    "data/meme_dev/0066_10184581.jpg",
+    "data/meme_dev/0187_10225478.jpg",
+    "data/meme_dev/0101_10191756.jpg",
+    "data/meme_dev/0193_10228601.jpg",
+    "data/meme_dev/0111_10193920.jpg",
+    "data/meme_dev/0121_10196082.jpg",
+    "data/meme_dev/0013_10178965.jpg",
+    "data/meme_dev/0002_10178994.jpg",
+    "data/meme_dev/0064_10184350.jpg",
+    "data/meme_dev/0044_10181523.jpg",
+    "data/meme_dev/0136_10202118.jpg",
+    "data/meme_dev/0170_10214893.jpg",
+    "data/meme_dev/0128_10198543.jpg",
+    "data/meme_dev/0076_10186532.jpg",
+    "data/meme_dev/0158_10211056.jpg",
+    "data/meme_dev/0167_10214171.jpg",
+    "data/meme_dev/0045_10181615.jpg",
+    "data/meme_dev/0130_10198959.jpg",
+    "data/meme_dev/0030_10179686.jpg",
+    "data/meme_dev/0003_16650056.jpg",
+    "data/meme_dev/0159_10211221.jpg",
+    "data/meme_dev/0015_10178995.jpg",
+    "data/meme_dev/0042_10181435.jpg",
+    "data/meme_dev/0126_10197357.jpg",
+    "data/meme_dev/0186_10225253.jpg",
+    "data/meme_dev/0162_10211529.jpg",
+    "data/meme_dev/0047_10182002.jpg",
+    "data/meme_dev/0110_10193857.jpg",
+    "data/meme_dev/0005_10178750.jpg",
+    "data/meme_dev/0194_10229213.jpg",
+    "data/meme_dev/0037_10180484.jpg",
+    "data/meme_dev/0122_10196211.jpg",
+    "data/meme_dev/0012_10178947.jpg",
+    "data/meme_dev/0036_10180480.jpg",
+    "data/meme_dev/0153_10208860.jpg",
+    "data/meme_dev/0069_10185310.jpg",
+    "data/meme_dev/0061_10183954.jpg",
+    "data/meme_dev/0195_10229670.jpg",
+    "data/meme_dev/0032_10179959.jpg",
+    "data/meme_dev/0172_10216121.jpg",
+    "data/meme_dev/0171_10215575.jpg",
+    "data/meme_dev/0060_10183950.jpg",
+    "data/meme_dev/0010_10178897.jpg",
+    "data/meme_dev/0144_10205090.jpg",
+    "data/meme_dev/0160_10211346.jpg",
+    "data/meme_dev/0052_10183062.jpg",
+    "data/meme_dev/0125_10196890.jpg",
+    "data/meme_dev/0106_10192911.jpg",
+    "data/meme_dev/0073_10186012.jpg",
+    "data/meme_dev/0113_10193990.jpg",
+    "data/meme_dev/0105_10192612.jpg",
+    "data/meme_dev/0095_10190998.jpg",
+    "data/meme_dev/0103_10191848.jpg",
+    "data/meme_dev/0145_10205339.jpg",
+    "data/meme_dev/0043_10181451.jpg",
+    "data/meme_dev/0000_12268686.jpg",
+    "data/meme_dev/0161_10211442.jpg",
+    "data/meme_dev/0192_10228182.jpg",
+    "data/meme_dev/0016_10179030.jpg",
+    "data/meme_dev/0080_10187750.jpg",
+    "data/meme_dev/0102_10191792.jpg",
+    "data/meme_dev/0038_10180496.jpg",
+    "data/meme_dev/0156_10210182.jpg",
+    "data/meme_dev/0176_10218648.jpg",
+    "data/meme_dev/0135_10201984.jpg",
+    "data/meme_dev/0078_10187244.jpg",
+    "data/meme_dev/0115_10194451.jpg",
+    "data/meme_dev/0019_10179093.jpg",
+    "data/meme_dev/0014_10178967.jpg",
+    "data/meme_dev/0177_10219353.jpg",
+    "data/meme_dev/0146_10206806.jpg",
+    "data/meme_dev/0179_10221060.jpg",
+    "data/meme_dev/0065_10184570.jpg",
+    "data/meme_dev/0084_10188089.jpg",
+    "data/meme_dev/0165_10213184.jpg",
+    "data/meme_dev/0046_10181681.jpg",
+    "data/meme_dev/0104_10192172.jpg",
+    "data/meme_dev/0079_10187436.jpg",
+    "data/meme_dev/0054_10183592.jpg",
+    "data/meme_dev/0196_10230054.jpg",
+    "data/meme_dev/0085_10188545.jpg",
+    "data/meme_dev/0118_10195478.jpg",
+    "data/meme_dev/0109_10193634.jpg",
+    "data/meme_dev/0133_10201020.jpg",
+    "data/meme_dev/0142_10203699.jpg",
+    "data/meme_dev/0033_10180354.jpg",
+    "data/meme_dev/0018_10179070.jpg",
+    "data/meme_dev/0140_10202659.jpg",
+    "data/meme_dev/0123_10196584.jpg",
+    "data/meme_dev/0175_10218429.jpg",
+    "data/meme_dev/0063_10184028.jpg",
+    "data/meme_dev/0083_10187905.jpg",
+    "data/meme_dev/0148_10207014.jpg",
+    "data/meme_dev/0100_10191705.jpg",
+    "data/meme_dev/0155_10209544.jpg",
+    "data/meme_dev/0072_10185738.jpg",
+    "data/meme_dev/0027_10179556.jpg",
+    "data/meme_dev/0184_10224435.jpg",
+    "data/meme_dev/0112_10193966.jpg",
+    "data/meme_dev/0051_10183028.jpg"
+  ],
+  "sample_size": 100,
+  "seed": 42,
+  "summary": {
+    "median_hamming_distance": {
+      "find_fast": {
+        "brightness_120": 10.0,
+        "jpeg_q50": 2.0,
+        "resize_80": 8.0,
+        "rotate_5": 72.0
+      },
+      "imagehash_phash": {
+        "brightness_120": 2.0,
+        "jpeg_q50": 0.0,
+        "resize_80": 0.0,
+        "rotate_5": 10.0
+      }
+    },
+    "median_normalized_distance": {
+      "find_fast": {
+        "brightness_120": 0.0390625,
+        "jpeg_q50": 0.0078125,
+        "resize_80": 0.03125,
+        "rotate_5": 0.28125
+      },
+      "imagehash_phash": {
+        "brightness_120": 0.03125,
+        "jpeg_q50": 0.0,
+        "resize_80": 0.0,
+        "rotate_5": 0.15625
+      }
+    },
+    "record_count": 800
+  },
+  "tier": "dev",
+  "tier_image_count": 200,
+  "timestamp": "2026-04-29T18:37:37+00:00"
+}

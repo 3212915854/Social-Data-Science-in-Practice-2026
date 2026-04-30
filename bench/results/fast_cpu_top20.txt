@@ -1,0 +1,28 @@
+         128328 function calls (127977 primitive calls) in 1.645 seconds
+
+   Ordered by: cumulative time
+   List reduced from 417 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      200    0.000    0.000    1.645    0.008 harness.py:172(<lambda>)
+      200    0.001    0.000    1.645    0.008 fast.py:97(hash_image)
+      200    0.105    0.001    1.643    0.008 baseline.py:97(from_file)
+      200    0.003    0.000    1.465    0.007 baseline.py:104(from_image)
+      200    0.004    0.000    1.181    0.006 baseline.py:136(find_hash_256_from_float_luma)
+      200    0.360    0.002    0.666    0.003 fast.py:26(box_filter)
+      200    0.385    0.002    0.385    0.002 baseline.py:171(dct_64_to_16)
+      600    0.231    0.000    0.240    0.000 {built-in method numpy.asarray}
+      200    0.069    0.000    0.188    0.001 fast.py:17(fill_float_luma_from_buffer_image)
+      400    0.176    0.000    0.176    0.000 {method 'tolist' of 'numpy.ndarray' objects}
+      400    0.001    0.000    0.087    0.000 Image.py:1265(copy)
+      200    0.083    0.000    0.083    0.000 baseline.py:163(decimate_float)
+      200    0.002    0.000    0.079    0.000 ImageFile.py:186(load)
+      200    0.070    0.000    0.070    0.000 {method 'decode' of 'ImagingDecoder' objects}
+      200    0.001    0.000    0.069    0.000 Image.py:3409(open)
+      200    0.003    0.000    0.044    0.000 baseline.py:191(dct_output_to_hash)
+     7616    0.040    0.000    0.040    0.000 {method 'read' of '_io.BufferedReader' objects}
+      200    0.028    0.000    0.028    0.000 baseline.py:29(torben)
+      200    0.000    0.000    0.012    0.000 Image.py:344(preinit)
+     17/5    0.000    0.000    0.012    0.002 <frozen importlib._bootstrap>:1390(_handle_fromlist)
+
+
